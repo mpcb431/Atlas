@@ -1,14 +1,14 @@
 {
   "id": "./",
-  "name": "Unicode Studio — 33 Collections",
+  "name": "Unicode Studio — 32 Collections",
   "short_name": "Unicode Studio",
-  "description": "Unicode typography, symbols & favorites",
+  "description": "Unicode keyboard, typography and symbols — 32 collections",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#f6f8fc",
-  "theme_color": "#1652a4",
+  "background_color": "#071d9a",
+  "theme_color": "#1f35ff",
   "icons": [
     {
       "src": "icons/icon-192.png",
@@ -21,6 +21,12 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
+    },
+    {
+      "src": "icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }

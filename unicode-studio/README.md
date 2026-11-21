@@ -1,11 +1,13 @@
-# Unicode Studio — 33 Collections
+# Unicode Studio — 32 Collections
 
-Persian/English Unicode typography and icons PWA.
+Unicode typography and symbols as an installable iPhone web app.
 
 ## Features
-
-26 styled Latin alphabets, 7 icon sets, RAU arrow collection, geometric symbols, superscript/subscript preview, supported native digits, and persistent personal favorites using localStorage. No tracking or backend.
+25 styled Latin alphabets, 7 icon/symbol collections, RAU arrows, 14 dedicated Unicode Roman numeral characters, keyboard composer, live preview, output copying, and favorites saved locally to the device. The unreadable Outlined Capitals collection was removed.
 
 ## iPhone installation
+Open https://mpcb431.github.io/Atlas/unicode-studio/ in Safari; tap Share → Add to Home Screen, enable Open as Web App, and tap Add.
 
-After GitHub Pages is enabled on this branch, open the HTTPS site using Safari, use Share → Add to Home Screen, enable Open as Web App and tap Add. The site has an Apple home screen icon and uses an offline service worker.
+Offline support uses the site-scoped service worker. The app does not require an account or send typed text to a server.
+
+App icon uses the final user-approved Unicode Studio illustration.
